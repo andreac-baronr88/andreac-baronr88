@@ -1,17 +1,68 @@
-<h1 align="center">Hi 👋, I'm Andrea Camila Baron Ruiz</h1>
-<h3 align="center">I am a passionate digital marketing data analyst with 9 years of experience</h3>
 
-- 👨‍💻 All of my projects are available at [https://github.com/andreac-baronr88](https://github.com/andreac-baronr88)
+# Hi, I'm Andrea Camila Baron Ruiz
 
-- 💬 Ask me about **google analytics, google tag manager, power bi, python, cleaning data, data visualization**
+### Marketing Data Science | Senior Analytics | Applied AI
 
-- 📫 How to reach me **andreac.baronr@gmail.com**
+Data and analytics professional with 9+ years of experience
+transforming complex data into actionable business decisions.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/andreacbaronr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/andrea-camila-bar%c3%b3n-ruiz" height="30" width="40" /></a>
-</p>
+My professional background combines marketing analytics,
+digital measurement, customer intelligence, and data-driven
+decision support.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+My independent technical portfolio explores statistical
+experimentation, causal inference, and applied generative AI.
 
+## Technical Focus
+
+- Marketing Experimentation & A/B Testing
+- Statistical Inference & Experimental Design
+- Causal Inference & Incrementality Measurement
+- Customer Analytics & Segmentation
+- Marketing Attribution & Performance Measurement
+- Advanced SQL & Python Analytics
+- Generative AI & Responsible AI
+
+## Featured Project
+
+### AI Marketing Intelligence
+
+An end-to-end marketing data science portfolio project
+combining statistical experimentation, causal inference,
+advanced SQL, PySpark, and locally executed generative AI.
+
+**Project highlights:**
+
+- 30,000 synthetic customer observations for A/B testing
+- 40,000 observations for factorial experimentation
+- 32 passing automated tests
+- 24 passing cross-engine validation checks
+- 8 interactive dashboard modules
+- Local LLM integration with statistical guardrails
+- Interactive marketing budget simulation
+
+[Explore the project](https://github.com/andreac-baronr88/ai-marketing-experimentation)
+
+![Marketing Intelligence Dashboard](https://raw.githubusercontent.com/andreac-baronr88/ai-marketing-experimentation/main/docs/images/01-executive-overview.png)
+
+## Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-315F91)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![Spark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?logo=googleanalytics&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## Professional Interests
+
+Marketing Data Science, Growth Analytics, Experimentation,
+Causal Modeling, Customer Intelligence, and Applied AI.
+
+## Contact
+
+- Based in Bogota, Colombia
+- Open to international remote opportunities
+- Email: andreac.baronr@gmail.com
