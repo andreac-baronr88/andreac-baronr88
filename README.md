@@ -61,8 +61,15 @@ advanced SQL, PySpark, and locally executed generative AI.
 Marketing Data Science, Growth Analytics, Experimentation,
 Causal Modeling, Customer Intelligence, and Applied AI.
 
-## Contact
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ACoAABbj41kB3dOD0j3ohkSjWjpIFg2OPEN7XEg)
+
+[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreac.baronr@gmail.com)
 
 - Based in Bogota, Colombia
 - Open to international remote opportunities
-- Email: andreac.baronr@gmail.com
+- Interested in Senior Data Science, Marketing Analytics,
+  Growth Analytics, Experimentation and Applied AI roles.
+
